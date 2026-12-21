@@ -10,7 +10,7 @@ const translations = {
         },
         hero: {
             greeting: "Hello, I'm",
-            name: "Mohammad Abu Khashrif",
+            name: "Mohammad Abu Kashreef",
             title: "Software Engineer & Full Stack Developer",
             subtitle: "Founder of \"Code Evolution\". I turn complex ideas into seamless, fast, and beautiful digital experiences.",
             requestService: "Request Service",
@@ -88,7 +88,7 @@ const translations = {
         about: {
             title: "About ",
             titleSpan: "Me",
-            p1: "I am Mohammad Abu Khashrif, a senior software engineer and founder of the \"Code Evolution\" platform. My passion is technology and how it can simplify our lives.",
+            p1: "I am Mohammad Abu Kashreef, a senior software engineer and founder of the \"Code Evolution\" platform. My passion is technology and how it can simplify our lives.",
             p2: "I have extensive experience in full stack development and content management systems (Blogger & WordPress). I pay attention to the smallest details, from clean code to aesthetic design and performance speed.",
             p3: "My goal is to empower individuals and companies with a strong digital presence through innovative technical solutions.",
             stats: {
@@ -128,7 +128,7 @@ const translations = {
             visit: "Visit Profile →"
         },
         footer: {
-            rights: "All Rights Reserved © 2026 Mohammad Abu Khashrif - Code Evolution"
+            rights: "All Rights Reserved © 2026 Mohammad Abu Kashreef - Code Evolution"
         }
     },
     ar: {
