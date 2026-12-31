@@ -14,13 +14,14 @@ https://mohammad.code-elta6ur.com/
 - `portfolio.html` — معرض الأعمال
 - `contact.html` — تواصل
 - `where-to-find-me.html` — منصات العمل الحر والحسابات
+- `en.html` — English version of the home page (also served at `/en`)
 - `meREADME.md` — ملف تعريفي موسّع
 
 ## البنية التقنية
 
 - واجهة HTML5 وCSS3 (`css/`) وJavaScript (`js/`) بدون إطار عمل، وصور في `img/`.
 - أجزاء خادم PHP: `setup.php` ومجلدا `admin/` و`api/` و`uploads/` لإدارة المحتوى/الرفع، وقواعد خادم `.htaccess`.
-- ملاحظة: ملف `en.html` موجود لكنه فارغ حالياً (النسخة الإنجليزية غير مكتملة).
+- `en.html` — النسخة الإنجليزية من الصفحة الرئيسية (تُفتح أيضاً عبر `/en`)
 
 ## التشغيل محلياً
 
