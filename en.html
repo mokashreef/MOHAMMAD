@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>try{localStorage.setItem("lang","en")}catch(e){}</script>
+    <link rel="canonical" href="https://mohammad.code-elta6ur.com/en.html">
+    <link rel="alternate" hreflang="en" href="https://mohammad.code-elta6ur.com/en.html">
+    <link rel="alternate" hreflang="ar" href="https://mohammad.code-elta6ur.com/">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Mohammad Abu Kashreef — Full-Stack Developer">
+    <meta property="og:description" content="Full-Stack developer with 4 years of experience and founder of Code Elta6ur. WordPress/WooCommerce, Laravel, React/Next.js and Blogger.">
+    <meta property="og:url" content="https://mohammad.code-elta6ur.com/en.html">
+    <meta name="description" content="Mohammad Abu Kashreef — Full-Stack developer with 4 years of experience and founder of Code Elta6ur. WordPress/WooCommerce, PHP/Laravel, React/Next.js, Node.js and Blogger. Arabic is my native language; my English is at beginner level.">
+    <title>Mohammad Abu Kashreef | Full-Stack Developer</title>
+    
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Icons (Phosphor Icons for a clean, modern look) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- GSAP & Lenis for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script>
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Loading Screen -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-text">MOHAMMAD</div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">M.</a>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn"><i class="ph ph-list"></i></button>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html" style="color:var(--primary)">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="where-to-find-me.html">Where to Find Me</a>
+            </nav>
+            
+            <div class="nav-controls">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme"><i class="ph ph-moon"></i></button>
+                <a class="icon-btn lang-switch" href="index.html" onclick="try{localStorage.setItem('lang','ar')}catch(e){}" aria-label="Switch to Arabic" title="Switch to Arabic">AR</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="bg-gradient-1"></div>
+        <div class="bg-gradient-2"></div>
+        
+        <div class="container hero-content gsap-reveal">
+            <div class="hero-subtitle">Hello, I'm</div>
+            <h1 class="title-xl hero-title mb-4">
+                <span>Mohammad Abu Kashreef</span>
+            </h1>
+            <h2 class="title-md mb-4">Full-Stack Developer</h2>
+            
+            <p class="hero-desc">
+                Founder of Code Elta6ur, with 4 years of experience building websites, online stores and web applications — mainly with WordPress/WooCommerce, PHP/Laravel, React/Next.js, Node.js and Blogger.
+            </p>
+            
+            <div class="hero-btns">
+                <a href="contact.html" class="btn btn-primary">Request Service</a>
+                <a href="portfolio.html" class="btn btn-outline">My Work</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About in brief (English) -->
+    <section class="section" aria-labelledby="en-about-title">
+        <div class="container">
+            <div class="section-header gsap-reveal mb-12 text-center">
+                <h2 class="title-lg mb-4" id="en-about-title">About in Brief</h2>
+            </div>
+            <div class="grid-3">
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-briefcase"></i></div>
+                    <h3>4 Years of Experience</h3>
+                    <p class="mb-4 text-sm text-secondary">Self-taught Full-Stack developer. I build and maintain websites, WooCommerce stores, landing pages and web apps, and I fix speed and technical problems on existing sites.</p>
+                </div>
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-buildings"></i></div>
+                    <h3>Founder of Code Elta6ur</h3>
+                    <p class="mb-4 text-sm text-secondary">Code Elta6ur is my software agency at <a href="https://code-elta6ur.net" target="_blank" rel="noopener noreferrer">code-elta6ur.net</a>; its educational platform lives at <a href="https://code-elta6ur.com" target="_blank" rel="noopener noreferrer">code-elta6ur.com</a>.</p>
+                </div>
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-translate"></i></div>
+                    <h3>Languages</h3>
+                    <p class="mb-4 text-sm text-secondary">Arabic is my native language. My English is at beginner level, so written messages are easiest for me — I read and reply carefully, and I use translation tools when needed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Previews -->
+    <section class="section pt-150">
+        <div class="container">
+            <div class="grid-3">
+                <!-- Portfolio Preview -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-briefcase"></i></div>
+                    <h3>Portfolio</h3>
+                    <p class="mb-4 text-sm text-secondary">Explore some of my recent work and projects.</p>
+                    <a href="portfolio.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">View More</a>
+                </div>
+                
+                <!-- About Me Preview -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-user"></i></div>
+                    <h3>About Me</h3>
+                    <p class="mb-4 text-sm text-secondary">Learn more about my background, experience, and skills.</p>
+                    <a href="about.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">View More</a>
+                </div>
+                
+                <!-- Services Preview -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-wrench"></i></div>
+                    <h3>Services</h3>
+                    <p class="mb-4 text-sm text-secondary">Professional technical solutions to build your digital presence.</p>
+                    <a href="services.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">View More</a>
+                </div>
+                
+                <!-- Contact Preview -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-envelope"></i></div>
+                    <h3>Contact</h3>
+                    <p class="mb-4 text-sm text-secondary">Get in touch for business inquiries and collaborations.</p>
+                    <a href="contact.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">View More</a>
+                </div>
+                
+                <!-- Find Me Preview -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-map-pin"></i></div>
+                    <h3>Where to Find Me</h3>
+                    <p class="mb-4 text-sm text-secondary">Connect with me on freelance platforms and social media.</p>
+                    <a href="where-to-find-me.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">View More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Services Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal mb-12 text-center">
+                <h2 class="title-lg mb-4"><span>Featured Services</span></h2>
+            </div>
+            
+            <div class="grid-3">
+                <!-- Service 1 -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-wrench"></i></div>
+                    <h3>Blogger Troubleshooting</h3>
+                    <p class="mb-4 text-sm text-secondary">Expert in diagnosing and fixing all Blogger technical issues quickly and professionally.</p>
+                    <a href="services.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">Learn More</a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-layout"></i></div>
+                    <h3>Complete Blogger Setup</h3>
+                    <p class="mb-4 text-sm text-secondary">A professional blog ready to earn from day one.</p>
+                    <a href="services.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">Learn More</a>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-paint-brush"></i></div>
+                    <h3>Template Customization</h3>
+                    <p class="mb-4 text-sm text-secondary">Customize templates to perfectly match your brand and requirements.</p>
+                    <a href="services.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">Learn More</a>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-code"></i></div>
+                    <h3>Professional Web Design</h3>
+                    <p class="mb-4 text-sm text-secondary">A modern website that reflects your identity and achieves your digital goals.</p>
+                    <a href="services.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">Learn More</a>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-wordpress-logo"></i></div>
+                    <h3>Professional WordPress Site</h3>
+                    <p class="mb-4 text-sm text-secondary">A complete WordPress site ready to work from day one.</p>
+                    <a href="services.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">Learn More</a>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card glass-panel gsap-reveal">
+                    <div class="service-icon"><i class="ph ph-browser"></i></div>
+                    <h3>Landing Page Development</h3>
+                    <p class="mb-4 text-sm text-secondary">Create a professional, fast, and responsive landing page to boost conversions.</p>
+                    <a href="services.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">Learn More</a>
+                </div>
+                
+                <!-- Service 7 (Consultation) -->
+                <div class="service-card glass-panel gsap-reveal" style="border: 1px solid var(--primary);">
+                    <div class="service-icon" style="background: var(--primary); color: white;"><i class="ph ph-lightbulb"></i></div>
+                    <h3>Consultation</h3>
+                    <p class="mb-4 text-sm text-secondary">Book a one-on-one consultation to discuss your project, architecture, technology stack, database design, code review, performance optimization, AI integration, or any software development topic.</p>
+                    <a href="services.html" class="btn btn-outline w-full text-center" style="display: block; margin-top: auto;">Learn More</a>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Code Elta6ur Ecosystem — native section in this portfolio's glass style ===== -->
+    <section class="section moh-eco" aria-labelledby="moh-eco-title">
+      <style>
+        .moh-eco{padding-top:0}
+        .moh-eco .moh-eco-head{text-align:center;margin-bottom:50px}
+        .moh-eco .moh-eco-kicker{color:var(--primary);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;margin-bottom:14px}
+        .moh-eco .moh-eco-sub{color:var(--text-secondary);font-size:1.15rem;max-width:640px;margin:14px auto 0}
+        .moh-eco .moh-eco-card{padding:40px 34px}
+        .moh-eco .moh-eco-card h3{margin-bottom:8px}
+        .moh-eco .moh-eco-count{color:var(--text-secondary);font-size:.9rem;margin-bottom:24px}
+        .moh-eco .moh-eco-links{display:flex;flex-direction:column;gap:10px;margin-top:auto}
+        .moh-eco .moh-eco-link{display:flex;flex-direction:column;gap:1px;padding:12px 18px;border:1px solid var(--border);border-radius:var(--radius-sm);color:var(--text-primary);text-decoration:none;font-weight:500;transition:var(--transition)}
+        .moh-eco .moh-eco-link small{color:var(--text-secondary);font-size:.78rem;font-weight:400;overflow-wrap:anywhere}
+        .moh-eco .moh-eco-link:hover,.moh-eco .moh-eco-link:focus-visible{border-color:var(--border-hover);color:var(--primary);transform:translateY(-2px);outline:none}
+        .moh-eco .moh-eco-cta{text-align:center;margin-top:50px}
+        @media(max-width:768px){.moh-eco .moh-eco-card{padding:32px 24px}}
+      </style>
+      <div class="container">
+        <div class="moh-eco-head">
+          <div class="moh-eco-kicker">One connected ecosystem</div>
+          <h2 class="title-lg" id="moh-eco-title">The Code Elta6ur Ecosystem</h2>
+          <p class="moh-eco-sub">Founded by Mohammad Abu Kashreef — the agency, the educational platform, the products and the live tools, all connected.</p>
+        </div>
+        <div class="grid-3">
+          <div class="service-card glass-panel moh-eco-card">
+            <div class="service-icon"><i class="ph ph-buildings"></i></div>
+            <h3>The Core</h3>
+            <p class="moh-eco-count">3 flagship websites</p>
+            <div class="moh-eco-links">
+                <a class="moh-eco-link" href="https://code-elta6ur.net" target="_blank" rel="noopener noreferrer"><span>Code Elta6ur Agency</span><small>code-elta6ur.net</small></a>
+                <a class="moh-eco-link" href="https://code-elta6ur.com" target="_blank" rel="noopener noreferrer"><span>Educational Platform</span><small>code-elta6ur.com</small></a>
+                <a class="moh-eco-link" href="https://mohammad.code-elta6ur.com" target="_blank" rel="noopener noreferrer"><span>Founder — Mohammad Abu Kashreef</span><small>mohammad.code-elta6ur.com</small></a>
+            </div>
+          </div>
+          <div class="service-card glass-panel moh-eco-card">
+            <div class="service-icon"><i class="ph ph-rocket-launch"></i></div>
+            <h3>Products &amp; Platforms</h3>
+            <p class="moh-eco-count">8 live products</p>
+            <div class="moh-eco-links">
+                <a class="moh-eco-link" href="https://portfolio.code-elta6ur.net" target="_blank" rel="noopener noreferrer"><span>AI Portfolio Builder</span><small>portfolio.code-elta6ur.net</small></a>
+                <a class="moh-eco-link" href="https://aijob.code-elta6ur.net" target="_blank" rel="noopener noreferrer"><span>aijob</span><small>aijob.code-elta6ur.net</small></a>
+                <a class="moh-eco-link" href="https://code-ora.com" target="_blank" rel="noopener noreferrer"><span>Code Ora</span><small>code-ora.com</small></a>
+                <a class="moh-eco-link" href="https://community.code-ora.com" target="_blank" rel="noopener noreferrer"><span>Code Ora Community</span><small>community.code-ora.com</small></a>
+                <a class="moh-eco-link" href="https://hardwarebase.code-elta6ur.com" target="_blank" rel="noopener noreferrer"><span>HardwareBase</span><small>hardwarebase.code-elta6ur.com</small></a>
+                <a class="moh-eco-link" href="https://code-elta6ur.sy" target="_blank" rel="noopener noreferrer"><span>Code Elta6ur Tools (Syria)</span><small>code-elta6ur.sy</small></a>
+                <a class="moh-eco-link" href="https://baccalaureate.code-elta6ur.sy" target="_blank" rel="noopener noreferrer"><span>Baccalaureate</span><small>baccalaureate.code-elta6ur.sy</small></a>
+                <a class="moh-eco-link" href="https://kora.code-elta6ur.com" target="_blank" rel="noopener noreferrer"><span>Kora Code</span><small>kora.code-elta6ur.com</small></a>
+            </div>
+          </div>
+          <div class="service-card glass-panel moh-eco-card">
+            <div class="service-icon"><i class="ph ph-github-logo"></i></div>
+            <h3>Live GitHub Tools</h3>
+            <p class="moh-eco-count">9 tools you can open now</p>
+            <div class="moh-eco-links">
+                <a class="moh-eco-link" href="https://mokashreef.github.io/Code-Snippet-Manager/" target="_blank" rel="noopener noreferrer"><span>Code Snippet Manager</span><small>mokashreef.github.io/Code-Snippet-Manager</small></a>
+                <a class="moh-eco-link" href="https://mokashreef.github.io/Prompt-Generator/" target="_blank" rel="noopener noreferrer"><span>Prompt Generator</span><small>mokashreef.github.io/Prompt-Generator</small></a>
+                <a class="moh-eco-link" href="https://mokashreef.github.io/aloslim/" target="_blank" rel="noopener noreferrer"><span>Al-Muslim</span><small>mokashreef.github.io/aloslim</small></a>
+                <a class="moh-eco-link" href="https://mokashreef.github.io/codeq/" target="_blank" rel="noopener noreferrer"><span>CodeQ</span><small>mokashreef.github.io/codeq</small></a>
+                <a class="moh-eco-link" href="https://mokashreef.github.io/Code-Timer-Tracker/" target="_blank" rel="noopener noreferrer"><span>Code Timer Tracker</span><small>mokashreef.github.io/Code-Timer-Tracker</small></a>
+                <a class="moh-eco-link" href="https://mokashreef.github.io/comprehensive-budget-management/" target="_blank" rel="noopener noreferrer"><span>Budget Management</span><small>mokashreef.github.io/comprehensive-budget-management</small></a>
+                <a class="moh-eco-link" href="https://github.com/mokashreef/Programmers-assistant" target="_blank" rel="noopener noreferrer"><span>Programmers Assistant</span><small>github.com/mokashreef/Programmers-assistant</small></a>
+                <a class="moh-eco-link" href="https://mokashreef.github.io/Aegis-AI/" target="_blank" rel="noopener noreferrer"><span>Aegis-AI</span><small>mokashreef.github.io/Aegis-AI</small></a>
+                <a class="moh-eco-link" href="https://mokashreef.github.io/Evidence-MCP/" target="_blank" rel="noopener noreferrer"><span>Evidence-MCP</span><small>mokashreef.github.io/Evidence-MCP</small></a>
+            </div>
+          </div>
+        </div>
+        <div class="moh-eco-cta">
+          <a class="btn btn-primary" href="https://code-elta6ur.net/ecosystem" target="_blank" rel="noopener noreferrer">Explore the Ecosystem</a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Code Elta6ur Ecosystem ===== --><!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>All Rights Reserved © Mohammad Abu Kashreef — Code Elta6ur</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
