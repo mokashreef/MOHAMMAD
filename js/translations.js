@@ -11,8 +11,8 @@ const translations = {
         hero: {
             greeting: "Hello, I'm",
             name: "Mohammad Abu Kashreef",
-            title: "Software Engineer & Full Stack Developer",
-            subtitle: "Founder of \"Code Evolution\". I turn complex ideas into seamless, fast, and beautiful digital experiences.",
+            title: "Full-Stack Developer",
+            subtitle: "Founder of Code Elta6ur, with 4 years of experience building websites, online stores and web applications.",
             requestService: "Request Service",
             myWork: "My Work"
         },
@@ -21,7 +21,7 @@ const translations = {
             titleSpan: "Services",
             subtitle: "Professional technical solutions to build your digital presence with confidence",
             s1Title: "Blogger Troubleshooting",
-            s1Desc: "Expert in diagnosing and fixing all Blogger technical issues quickly and professionally.",
+            s1Desc: "Diagnosing and fixing Blogger technical issues, with clear steps and honest timelines.",
             s1f1: "Template & code error fixing",
             s1f2: "Indexing & AdSense issues",
             s1f3: "Speed optimization",
@@ -88,13 +88,13 @@ const translations = {
         about: {
             title: "About ",
             titleSpan: "Me",
-            p1: "I am Mohammad Abu Kashreef, a senior software engineer and founder of the \"Code Evolution\" platform. My passion is technology and how it can simplify our lives.",
-            p2: "I have extensive experience in full stack development and content management systems (Blogger & WordPress). I pay attention to the smallest details, from clean code to aesthetic design and performance speed.",
+            p1: "I am Mohammad Abu Kashreef, a Full-Stack developer with 4 years of experience and founder of Code Elta6ur. Arabic is my native language; my English is at beginner level.",
+            p2: "I build websites, online stores and web applications with WordPress/WooCommerce, PHP/Laravel, React/Next.js, Node.js and Blogger, and I care about clean code, design detail and performance.",
             p3: "My goal is to empower individuals and companies with a strong digital presence through innovative technical solutions.",
             stats: {
-                experience: "+4 Years Experience",
-                projects: "+99 Projects Completed",
-                clients: "+200 Happy Clients"
+                experience: "4 Years Experience",
+                projects: "Websites, Stores & Web Apps",
+                clients: "Arabic Native · Beginner English"
             }
         },
         contact: {
@@ -128,7 +128,7 @@ const translations = {
             visit: "Visit Profile →"
         },
         footer: {
-            rights: "All Rights Reserved © 2026 Mohammad Abu Kashreef - Code Evolution"
+            rights: "All Rights Reserved © 2026 Mohammad Abu Kashreef - Code Elta6ur"
         }
     },
     ar: {
@@ -143,8 +143,8 @@ const translations = {
         hero: {
             greeting: "أهلاً، أنا",
             name: "محمد أبو خشريف",
-            title: "مهندس برمجيات ومطور مواقع متكامل",
-            subtitle: "مؤسس منصة \"كود التطور\". أقوم بتحويل الأفكار المعقدة إلى تجارب رقمية سلسة، سريعة، وجميلة.",
+            title: "مطور Full-Stack",
+            subtitle: "مؤسس Code Elta6ur، بخبرة 4 سنوات في بناء المواقع والمتاجر الإلكترونية وتطبيقات الويب.",
             requestService: "اطلب خدمة",
             myWork: "شاهد أعمالي"
         },
@@ -153,7 +153,7 @@ const translations = {
             titleSpan: "ــي",
             subtitle: "حلول تقنية احترافية لبناء تواجدك الرقمي بثقة",
             s1Title: "حل مشاكل بلوجر",
-            s1Desc: "خبير في تشخيص وحل كافة المشاكل التقنية في منصة بلوجر بسرعة واحترافية.",
+            s1Desc: "تشخيص وحل مشاكل بلوجر التقنية بخطوات واضحة ومواعيد صادقة.",
             s1f1: "إصلاح أخطاء القوالب والأكواد",
             s1f2: "مشاكل الفهرسة وأدسنس",
             s1f3: "تسريع وتحسين أداء المدونة",
@@ -220,13 +220,13 @@ const translations = {
         about: {
             title: "مـن ",
             titleSpan: "أنـا",
-            p1: "أنا محمد أبو خشريف، مهندس برمجيات ومؤسس منصة \"كود التطور\". شغفي هو التكنولوجيا وكيف يمكنها تبسيط حياتنا.",
-            p2: "أمتلك خبرة واسعة في تطوير المواقع الشاملة (Full Stack) وأنظمة إدارة المحتوى (بلوجر وووردبريس). أهتم بأدق التفاصيل، من الكود النظيف إلى التصميم الجمالي وسرعة الأداء.",
+            p1: "أنا محمد أبو خشريف، مطور Full-Stack بخبرة 4 سنوات ومؤسس Code Elta6ur. العربية لغتي الأم، وإنجليزيتي بمستوى مبتدئ.",
+            p2: "أبني مواقع ومتاجر إلكترونية وتطبيقات ويب بـ WordPress/WooCommerce وPHP/Laravel وReact/Next.js وNode.js وBlogger، وأهتم بنظافة الكود وتفاصيل التصميم والأداء.",
             p3: "هدفي هو تمكين الأفراد والشركات من التواجد الرقمي القوي من خلال حلول تقنية مبتكرة.",
             stats: {
-                experience: "+4 سنوات خبرة",
-                projects: "+99 مشروع مكتمل",
-                clients: "+200 عميل سعيد"
+                experience: "4 سنوات خبرة",
+                projects: "مواقع ومتاجر وتطبيقات ويب",
+                clients: "العربية لغة أم · إنجليزية مبتدئة"
             }
         },
         contact: {
@@ -260,7 +260,7 @@ const translations = {
             visit: "زيارة الحساب ←"
         },
         footer: {
-            rights: "جميع الحقوق محفوظة © 2026 محمد أبو خشريف - كود التطور"
+            rights: "جميع الحقوق محفوظة © 2026 محمد أبو خشريف - Code Elta6ur"
         }
     }
 };
