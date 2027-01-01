@@ -144,7 +144,7 @@ $projects = [
     [$bl, 'عرب جيمز', 'Arab Games', '', 'https://arabgameings.blogspot.com/', 20],
     [$bl, 'ويستمر الخبر', 'News Blog', '', 'https://wastmral5abr.blogspot.com/', 21],
     // WordPress
-    [$wp, 'منصة كود التطور', 'Code Elta6ur', '/img/code elta6ur.png', 'https://code-elta6ur.com/', 22],
+    [$wp, 'Code Elta6ur', 'Code Elta6ur', '/img/code elta6ur.png', 'https://code-elta6ur.com/', 22],
     [$wp, 'صحتي تاج', 'Sihtitaj', '/img/sihtitaj.png', 'https://sihtitaj.com/', 23],
     [$wp, 'سياحة وسفر', 'Travel & Tourism', '/img/alons.png', 'https://alons-safr88.com', 24],
     [$wp, 'سوق الرومية', 'Sougroumia Store', '/img/sougroumia.png', 'https://sougroumia.com/', 25],
@@ -162,10 +162,10 @@ echo "<p class='ok'>✅ تم إنشاء " . count($projects) . " مشروع</p>"
 $heroContent = json_encode([
     'title' => 'أهلاً، أنا <span style="color:var(--primary-color)">محمد</span>',
     'titleEn' => 'Hi, I\'m <span style="color:var(--primary-color)">Mohammad</span>',
-    'subtitle' => 'مهندس برمجيات ومطور واجهات مستخدم',
-    'subtitleEn' => 'Software Engineer & Frontend Developer',
-    'description' => 'مؤسس منصة وقناة "كود التطور". أحول الأفكار المعقدة إلى تجارب رقمية سلسة، سريعة، وجميلة.',
-    'descriptionEn' => 'Founder of "Code Elta6ur" platform & channel. I turn complex ideas into smooth, fast, and beautiful digital experiences.',
+    'subtitle' => 'مطور Full-Stack بخبرة 4 سنوات',
+    'subtitleEn' => 'Full-Stack Developer — 4 years of experience',
+    'description' => 'مؤسس Code Elta6ur. أبني مواقع ومتاجر إلكترونية وتطبيقات ويب.',
+    'descriptionEn' => 'Founder of Code Elta6ur. I build websites, online stores and web applications.',
     'btnPrimary' => 'اطلب خدمتك',
     'btnPrimaryEn' => 'Request Service',
     'btnSecondary' => 'شاهد أعمالي',
@@ -173,10 +173,10 @@ $heroContent = json_encode([
 ], JSON_UNESCAPED_UNICODE);
 
 $aboutContent = json_encode([
-    'text1' => 'أنا محمد، مهندس برمجيات ومؤسس منصة "كود التطور". شغفي هو التكنولوجيا وكيف يمكنها تسهيل حياتنا.',
-    'text1En' => 'I\'m Mohammad, a software engineer and founder of the "Code Elta6ur" platform. My passion is technology and how it can make our lives easier.',
-    'text2' => 'أمتلك خبرة واسعة في تطوير الواجهات الأمامية (Frontend) وإدارة أنظمة المحتوى (Blogger & Wordpress). أهتم بأدق التفاصيل، من نظافة الكود إلى جمالية التصميم وسرعة الأداء.',
-    'text2En' => 'I have extensive experience in frontend development and content management systems (Blogger & WordPress). I pay attention to the finest details, from clean code to beautiful design and fast performance.',
+    'text1' => 'أنا محمد أبو خشريف، مطور Full-Stack بخبرة 4 سنوات ومؤسس Code Elta6ur. العربية لغتي الأم، وإنجليزيتي بمستوى مبتدئ.',
+    'text1En' => 'I am Mohammad Abu Kashreef, a Full-Stack developer with 4 years of experience and founder of Code Elta6ur. Arabic is my native language; my English is at beginner level.',
+    'text2' => 'أبني مواقع ومتاجر وتطبيقات ويب بـ WordPress/WooCommerce وPHP/Laravel وReact/Next.js وNode.js وBlogger، وأهتم بنظافة الكود وتفاصيل التصميم والأداء.',
+    'text2En' => 'I build websites, online stores and web applications with WordPress/WooCommerce, PHP/Laravel, React/Next.js, Node.js and Blogger, and I care about clean code, design detail and performance.',
     'text3' => 'هدفي هو تمكين الأفراد والشركات من التواجد الرقمي القوي من خلال حلول تقنية مبتكرة.',
     'text3En' => 'My goal is to empower individuals and businesses with a strong digital presence through innovative technical solutions.',
     'image' => '/img/me.png'
