@@ -216,8 +216,8 @@ const portfolioData = [
     // Wordpress
     {
         id: "code-elta6ur",
-        titleEn: "Code elta6ur",
-        titleAr: "كود التطور",
+        titleEn: "Code Elta6ur",
+        titleAr: "Code Elta6ur",
         category: "wordpress",
         categoryEn: "Wordpress",
         categoryAr: "ووردبريس",
